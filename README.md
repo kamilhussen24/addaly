@@ -124,7 +124,7 @@ addaly/
 You need **Go 1.24 or newer** and **Node.js 20 or newer**.
 
 ```bash
-git clone <your-repo-url> addaly
+git clone https://github.com/kamilhussen24/addaly.git
 cd addaly
 
 # 1. Install frontend packages
